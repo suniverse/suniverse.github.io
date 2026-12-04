@@ -50,7 +50,7 @@ image:
   preview_only: false
 projects: []
 slides: ""
-draft: true
+draft: false
 
 ---
 
